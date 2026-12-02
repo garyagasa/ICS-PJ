@@ -1,0 +1,27 @@
+[PASS] abs-asum-cmov.json
+[PASS] abs-asum-jmp.json
+[PASS] asum.json
+[PASS] asumi.json
+[PASS] asumr.json
+[PASS] cjr.json
+[PASS] j-cc.json
+[PASS] poptest.json
+[PASS] prog1.json
+[PASS] prog10.json
+[PASS] prog2.json
+[PASS] prog3.json
+[PASS] prog4.json
+[PASS] prog5.json
+[PASS] prog6.json
+[PASS] prog7.json
+[PASS] prog8.json
+[PASS] prog9.json
+[PASS] pushquestion.json
+[PASS] pushtest.json
+[PASS] ret-hazard.json
+
+========================================
+Test Cases Passed: 21 / 21
+Base Score:        60.00 / 60.00
+========================================
+All correct! Congratulations!

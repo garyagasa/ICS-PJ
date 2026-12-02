@@ -1,0 +1,9 @@
+step  PC(next)  rax  rdx  rsp    MEM[0xf8]  ZF SF OF  STAT
+   1  0x00a       0    0  0x100          0   1  0  0     1
+   2  0x014      10    0  0x100          0   1  0  0     1
+   3  0x01e      10    3  0x100          0   1  0  0     1
+   4  0x030      10    3  0x0f8         39   1  0  0     1
+   5  0x032      13    3  0x0f8         39   0  0  0     1
+   6  0x027      13    3  0x100         39   0  0  0     1
+   7  0x027      13    3  0x100         39   0  0  0     2
+Verified: rax=13, rsp restored to 0x100, STAT=HLT.

@@ -1,0 +1,28 @@
+test_address_addition_wraps_to_64_bits (test_cpu.SimulatorBoundaryTests.test_address_addition_wraps_to_64_bits) ... ok
+test_all_conditions_for_cmov_and_jump (test_cpu.SimulatorBoundaryTests.test_all_conditions_for_cmov_and_jump) ... ok
+test_arithmetic_boundaries (test_cpu.SimulatorBoundaryTests.test_arithmetic_boundaries) ... ok
+test_call_and_ret_save_next_instruction_address (test_cpu.SimulatorBoundaryTests.test_call_and_ret_save_next_instruction_address) ... ok
+test_failed_load_retains_course_writeback_semantics (test_cpu.SimulatorBoundaryTests.test_failed_load_retains_course_writeback_semantics) ... ok
+test_failed_pop_does_not_execute_following_instruction (test_cpu.SimulatorBoundaryTests.test_failed_pop_does_not_execute_following_instruction) ... ok
+test_failed_push_retains_course_writeback_semantics (test_cpu.SimulatorBoundaryTests.test_failed_push_retains_course_writeback_semantics) ... ok
+test_failed_store_does_not_partially_write_or_advance_pc (test_cpu.SimulatorBoundaryTests.test_failed_store_does_not_partially_write_or_advance_pc) ... ok
+test_halt_preserves_pc_and_records_one_terminal_snapshot (test_cpu.SimulatorBoundaryTests.test_halt_preserves_pc_and_records_one_terminal_snapshot) ... ok
+test_immediate_little_endian_and_signed_json (test_cpu.SimulatorBoundaryTests.test_immediate_little_endian_and_signed_json) ... ok
+test_invalid_function_codes (test_cpu.SimulatorBoundaryTests.test_invalid_function_codes) ... ok
+test_invalid_opcodes (test_cpu.SimulatorBoundaryTests.test_invalid_opcodes) ... ok
+test_invalid_register_fields (test_cpu.SimulatorBoundaryTests.test_invalid_register_fields) ... ok
+test_jump_to_bad_address_fails_on_next_fetch (test_cpu.SimulatorBoundaryTests.test_jump_to_bad_address_fails_on_next_fetch) ... ok
+test_last_complete_quadword_is_accessible (test_cpu.SimulatorBoundaryTests.test_last_complete_quadword_is_accessible) ... ok
+test_memory_roundtrip_negative_displacement_and_unaligned_address (test_cpu.SimulatorBoundaryTests.test_memory_roundtrip_negative_displacement_and_unaligned_address) ... ok
+test_nop_preserves_registers_and_condition_codes (test_cpu.SimulatorBoundaryTests.test_nop_preserves_registers_and_condition_codes) ... ok
+test_pc_out_of_range (test_cpu.SimulatorBoundaryTests.test_pc_out_of_range) ... ok
+test_pop_rsp_memory_value_wins_over_increment (test_cpu.SimulatorBoundaryTests.test_pop_rsp_memory_value_wins_over_increment) ... ok
+test_push_rsp_stores_old_value (test_cpu.SimulatorBoundaryTests.test_push_rsp_stores_old_value) ... ok
+test_truncated_immediate (test_cpu.SimulatorBoundaryTests.test_truncated_immediate) ... ok
+test_truncated_register_byte (test_cpu.SimulatorBoundaryTests.test_truncated_register_byte) ... ok
+test_yo_parser_comments_blank_lines_and_data (test_cpu.SimulatorBoundaryTests.test_yo_parser_comments_blank_lines_and_data) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.012s
+
+OK
